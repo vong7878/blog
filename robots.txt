@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vongvilay-dev.github.io/blog/sitemap.xml
+Sitemap: https://blog.saisathomevongvilay.workers.dev/sitemap.xml
