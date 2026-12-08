@@ -2,20 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://vongvilay-dev.github.io/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://blog.saisathomevongvilay.workers.dev/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="lo" href="https://vongvilay-dev.github.io/blog/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://vongvilay-dev.github.io/blog/" />
-    <xhtml:link rel="alternate" hreflang="th" href="https://vongvilay-dev.github.io/blog/" />
-    <xhtml:link rel="alternate" hreflang="vi" href="https://vongvilay-dev.github.io/blog/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vongvilay-dev.github.io/blog/" />
+    <xhtml:link rel="alternate" hreflang="lo" href="https://blog.saisathomevongvilay.workers.dev/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://blog.saisathomevongvilay.workers.dev/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://blog.saisathomevongvilay.workers.dev/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://blog.saisathomevongvilay.workers.dev/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blog.saisathomevongvilay.workers.dev/" />
   </url>
   <url>
-    <loc>https://vongvilay-dev.github.io/blog/From%20Home%20to%20Da%20%20Nang.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://blog.saisathomevongvilay.workers.dev/From%20Home%20to%20Da%20Nang.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="lo" href="https://blog.saisathomevongvilay.workers.dev/From%20Home%20to%20Da%20Nang.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://blog.saisathomevongvilay.workers.dev/From%20Home%20to%20Da%20Nang.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://blog.saisathomevongvilay.workers.dev/From%20Home%20to%20Da%20Nang.html" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://blog.saisathomevongvilay.workers.dev/From%20Home%20to%20Da%20Nang.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blog.saisathomevongvilay.workers.dev/From%20Home%20to%20Da%20Nang.html" />
   </url>
 </urlset>
